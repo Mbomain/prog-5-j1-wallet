@@ -1,4 +1,4 @@
-name: Java Lint + Sonar
+name: Java Lint
 
 on:
   push:
